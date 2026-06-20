@@ -1,0 +1,7 @@
+[project]
+name = "proyecto-datos"
+version = "0.1.0"
+description = "Este es mi proyecto de prueba con datos"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
